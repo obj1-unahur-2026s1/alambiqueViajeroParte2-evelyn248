@@ -1,3 +1,6 @@
+import alambique2.*
+
+//LUKE Y EL ALAMBIQUE VELOZ
 object luke{
     var cantidadViajes = 0
     var recuerdo = null
@@ -29,6 +32,8 @@ object alambiqueVeloz {
     method patenteValida() = patente.head() == "A"
 }
 
+//CIUDADES
+
 object paris{
     method recuerdoTipico() = "Llavero Torre Eiffel"
     method puedeLlegar(movil) =  movil.puedeFuncionar() 
@@ -54,6 +59,7 @@ object lasVegas{
     method puedeLlegar(vehiculo) = homenaje.puedeLlegar(vehiculo)
 }
 
+//VEICULOS
 object antigualla {
     var gangsters = 7
     method puedeFuncionar() = gangsters.even()
